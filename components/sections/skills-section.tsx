@@ -129,7 +129,7 @@ export function SkillsSection({ standalone = false }: { standalone?: boolean } =
         {/* Bottom stat line */}
         <FadeIn delay={0.2} className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8">
           {[
-            { label: "Technologies", value: "15+" },
+            { label: "Technologies", value: "20+" },
             { label: "Years coding", value: "3+"  },
             { label: "Production systems", value: "5+" },
             { label: "Certifications", value: "3"  },

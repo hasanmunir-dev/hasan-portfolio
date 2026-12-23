@@ -8,27 +8,43 @@
  * `<meta name="description">` on key pages, and the Person / WebSite JSON-LD.
  */
 export const PERSON_DESCRIPTION =
-  "I'm a Lahore-based Full-Stack Software Engineer specializing in product engineering across frontend, backend, databases, cloud infrastructure and deployment. I work primarily with Next.js, React, TypeScript, Node.js, Express, FastAPI, PostgreSQL and Supabase, and have built multi-tenant B2B platforms across education, logistics and retail.";
+  "I'm a Lahore-based Full-Stack Software Engineer with over 3 years of industry experience building web applications, B2B SaaS platforms, and enterprise integrations. I work across frontend, backend, databases, API architecture, and deployment, using technologies including Next.js, React, TypeScript, Node.js, Express, FastAPI, Python, PostgreSQL, MongoDB, and Supabase. My experience spans product engineering, multi-tenant systems, and telecom API integrations using TM Forum Open APIs.";
 
 export const QUICK_FACTS: { k: string; v: string; accent?: boolean }[] = [
   { k: "Role", v: "Full-Stack Software Engineer" },
   { k: "Location", v: "Lahore, Pakistan · UTC+5" },
-  { k: "Focus", v: "Multi-tenant B2B SaaS, end to end" },
-  { k: "Experience", v: "2+ years shipping production systems" },
-  { k: "Status", v: "Open to work", accent: true },
+  { k: "Focus", v: "Multi-tenant B2B SaaS, Product Engineering & Enterprise Integrations" },
+  { k: "Experience", v: "3+ years shipping production systems" },
+  { k: "Status", v: "Open to work", accent: false },
 ];
 
 /** Longer-form bio paragraphs for the /about page. */
 export const BIO_PARAGRAPHS = [
-  "I build multi-tenant SaaS platforms end to end, from Row-Level-Security data models and Express APIs to the interfaces people use every day. Not a frontend dev who dabbles in backend, not a backend dev who avoids CSS. A genuine full-stack engineer.",
-  "Over a year at TSN as lead developer on three multi-tenant B2B platforms, a school management system, a freight & delivery platform, and a repair-shop POS, all on Next.js, Express, and Supabase with PostgreSQL Row-Level Security. Before that, a year-long apprenticeship at SeeBiz inside a production MERN codebase.",
-  "Solo, I've shipped Zikron, a personal-knowledge app, and Attrisense, an ML attrition-risk tool, from data modelling and model training through to the deployed frontend.",
+  "I build software across the full stack, from database architecture and backend services to frontend experiences and production deployments. I enjoy understanding how systems work as a whole, designing reliable architectures, and turning product requirements into maintainable software.",
+  "At The Social Nexus (TSN), I worked on three multi-tenant B2B platforms spanning education, freight and delivery, and repair-shop management. My work covered application architecture, authentication, role-based access control, PostgreSQL Row-Level Security, billing workflows, booking systems, and administrative features. Before that, I completed a year-long MERN stack training and development experience at SeeBiz, working within a production codebase.",
+  "Currently, at KloudVille, I work on enterprise telecom applications and integrations for Ooredoo Qatar. My responsibilities include implementing server-side JavaScript extensions, mapping internal data models to TM Forum API specifications, developing product order and subscription workflows, and integrating external REST APIs. This has expanded my experience into enterprise application platforms and telecom BSS/OSS integration workflows.",
+  "Alongside professional work, I've independently built projects such as Zikron, a personal-knowledge application, and Attrisense, an ML-based attrition-risk tool. These projects reflect my interest in taking ideas from data modelling and implementation through to usable applications."
 ];
 
 export const MARQUEE_ITEMS = [
-  "Next.js", "React", "TypeScript", "Node.js", "Express",
-  "FastAPI", "Python", "MongoDB", "PostgreSQL", "REST APIs",
-  "System Design", "Tailwind CSS", "Docker", "AWS", "Redis",
+  "Next.js",
+  "React",
+  "TypeScript",
+  "JavaScript",
+  "Node.js",
+  "Express",
+  "FastAPI",
+  "Python",
+  "MongoDB",
+  "PostgreSQL",
+  "Supabase",
+  "REST APIs",
+  "TM Forum APIs",
+  "System Design",
+  "Tailwind CSS",
+  "Docker",
+  "AWS",
+  "Redis",
 ];
 
 export const PHILOSOPHY = [
@@ -62,15 +78,21 @@ export const PHILOSOPHY = [
 /** Problem domains — surfaced on /about and /skills, and echoed in `knowsAbout`. */
 export const WORK_AREAS = [
   "Full-Stack Web Development",
+  "Product Engineering",
+  "Enterprise Application Development",
   "Backend Architecture",
   "REST API Design",
+  "API Integration & Development",
+  "TM Forum Open APIs",
+  "Telecom Application Integration",
+  "Product Order Management",
+  "Subscription Management",
   "Database Architecture",
   "Multi-Tenant SaaS",
   "Authentication & Authorization",
   "RBAC & Permission Systems",
   "PostgreSQL Row-Level Security",
   "Server-Side Rendering",
-  "API Integrations",
   "Payment Integrations",
   "Real-Time Applications",
   "Performance Optimization",
@@ -87,9 +109,12 @@ export const WORK_AREAS = [
 export const HOW_I_WORK = [
   "Translate product requirements into technical plans",
   "Design APIs and database boundaries",
-  "Work across frontend and backend",
+  "Implement backend services and frontend features",
+  "Build and maintain API integrations",
+  "Work with existing enterprise platforms and codebases",
   "Review and maintain existing codebases",
-  "Debug production issues",
+  "Debug application and integration issues",
+  "Test and validate API requests and responses",
   "Deploy and monitor applications",
   "Communicate technical tradeoffs clearly",
 ];
@@ -97,18 +122,30 @@ export const HOW_I_WORK = [
 /** Expanded topic list for Person JSON-LD `knowsAbout`. */
 export const KNOWS_ABOUT = [
   "Full-Stack Software Engineering",
+  "Product Engineering",
+  "Enterprise Application Development",
   "Next.js",
   "React",
   "TypeScript",
+  "JavaScript",
   "Node.js",
   "Express",
   "FastAPI",
   "Python",
   "PostgreSQL",
+  "MongoDB",
   "Supabase",
+  "MySQL",
   "Row-Level Security",
   "Multi-tenant SaaS Architecture",
   "REST API Design",
+  "API Integration",
+  "TM Forum Open APIs",
+  "TMF622 Product Ordering",
+  "TMF633 Service Catalog",
+  "Telecom BSS/OSS Integration",
+  "Product Order Management",
+  "Subscription Management",
   "System Design",
   "Cloud Infrastructure & Deployment",
   "CI/CD Pipelines",
